@@ -1,0 +1,15 @@
+vendor_id,name,tax_id,address,city,postal,bank_routing,bank_account,status
+V001,Northwind Office Supply Inc,41-2290031,PO Box 100,Dayton,45401,,,active
+V002,Harbor Freight Logistics LLC,93-1182004,PO Box 22,Tacoma,98401,125000105,88120031,active
+V003,Greenleaf Janitorial,74-5521980,12 Elm Street,Austin,78701,111000025,40022918,active
+V004,Summit Property LLC,84-3310772,500 Main St,Denver,80202,102000021,77310044,active
+V005,Brightline Telecom,,PO Box 9,Reno,89501,,,active
+V006,Northwind Office Supply,41-2290031,P.O. Box 100,Dayton,45401,,,active
+V007,Cedar & Pine Catering,82-6610013,88 Oak Ave,Boise,83702,124100064,55018822,active
+V008,Greenleaf Janitorial Services,,12 Elm St.,Austin,78701,111000025,40022918,active
+V009,Atlas Software Inc,91-7781230,1 Cloud Way,Seattle,98101,125000024,10093321,active
+V010,Redwood Print Co,93-4410022,7 Mill Rd,Eugene,97401,123000220,66123009,active
+V011,Redwood Printing Company,93-4410022,7 Mill Road,Eugene,97401,123000220,66123009,inactive
+V012,Bluewater Plumbing,39-2081150,3 Lake Dr,Madison,53703,075000022,31188420,active
+V013,J. Rivera Consulting,,41 Pine Ct,Austin,78704,111000025,90031177,active
+V014,Quarry Stone Supply,87-1120931,220 Quarry Rd,Provo,84601,124000054,22018813,active

@@ -1,0 +1,23 @@
+vendor,invoice_number,invoice_date,payment_date,amount,status,remit_to
+Northwind Office Supply,INV-1001,2026-09-02,2026-09-16,412.50,paid,PO Box 100 Dayton OH
+Harbor Freight Logistics,HF-7781,2026-09-03,2026-09-17,1850.00,paid,PO Box 22 Tacoma WA
+Greenleaf Janitorial,GL-332,2026-09-05,2026-09-19,780.00,paid,12 Elm St Austin TX
+Summit Property LLC,RENT-SEP,2026-09-01,2026-09-01,4200.00,paid,500 Main St Denver CO
+Brightline Telecom,BT-55102,2026-09-08,2026-09-22,329.99,paid,PO Box 9 Reno NV
+Northwind Office Supply,INV-1009,2026-09-12,2026-09-26,96.20,paid,PO Box 100 Dayton OH
+Harbor Freight Logistics,HF-7781,2026-09-03,2026-09-30,1850.00,paid,PO Box 22 Tacoma WA
+Cedar & Pine Catering,CP-2026-118,2026-09-15,2026-09-29,640.00,paid,88 Oak Ave Boise ID
+Summit Property LLC,RENT-OCT,2026-10-01,2026-10-01,4200.00,paid,500 Main St Denver CO
+Greenleaf Janitorial,GL 332,2026-09-05,2026-10-03,780.00,paid,12 Elm St Austin TX
+Atlas Software Inc,AT-9001,2026-10-02,2026-10-16,1200.00,paid,1 Cloud Way Seattle WA
+Brightline Telecom,BT-56110,2026-10-08,2026-10-22,329.99,paid,PO Box 9 Reno NV
+Atlas Software,AT-9001,2026-10-02,2026-10-24,1200.00,voided,1 Cloud Way Seattle WA
+Redwood Print Co,RP-4410,2026-10-10,2026-10-24,2315.75,paid,7 Mill Rd Eugene OR
+Redwood Printing Company,RP4410,2026-10-10,2026-11-03,2315.75,paid,7 Mill Rd Eugene OR
+Cedar & Pine Catering,CP-2026-131,2026-10-14,2026-10-28,640.00,paid,88 Oak Ave Boise ID
+Summit Property LLC,RENT-NOV,2026-11-01,2026-11-01,4200.00,paid,500 Main St Denver CO
+Northwind Office Supply,INV-1021,2026-11-03,2026-11-17,388.10,paid,PO Box 100 Dayton OH
+Bluewater Plumbing,BW-208,2026-11-04,2026-11-18,975.00,paid,3 Lake Dr Madison WI
+Bluewater Plumbing,BW-210,2026-11-06,2026-11-20,975.00,paid,3 Lake Dr Madison WI
+Brightline Telecom,BT-57090,2026-11-08,2026-11-22,329.99,paid,PO Box 9 Reno NV
+Harbor Freight Logistics,HF-8012,2026-11-10,2026-11-24,2210.00,paid,PO Box 22 Tacoma WA

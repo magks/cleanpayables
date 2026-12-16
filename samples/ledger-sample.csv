@@ -1,0 +1,6 @@
+date,invoice_number,amount,type
+2026-11-02,RP4501,1210.00,invoice
+2026-11-09,RP-4517,860.40,invoice
+2026-11-15,CHK-20331,1500.00,payment
+2026-11-18,RP-4533,2054.00,invoice
+2026-11-21,CM-91,120.00,credit
