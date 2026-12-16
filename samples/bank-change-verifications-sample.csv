@@ -1,0 +1,7 @@
+id,timestamp,vendor,method,verified_by,phone_on_file
+CB01,2026-11-04T19:00:00Z,V02,callback,j.patel,y
+CB02,2026-11-05T18:30:00Z,V03,callback,s.okafor,y
+CB03,2026-11-06T16:10:00Z,V04,callback,s.okafor,y
+CB04,2026-11-09T15:30:00Z,V05,email,s.okafor,n
+CB05,2026-11-09T15:35:00Z,V06,callback,s.okafor,y
+CB06,2026-11-10T16:00:00Z,V07,callback,s.okafor,y
