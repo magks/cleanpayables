@@ -1,0 +1,22 @@
+id,card_id,date,time,merchant,category,amount,receipt,note
+TX-001,PC-101,2026-10-05,09:15,Harbor Office Furniture,Office Equipment,640.00,yes,Standing desk for warehouse lead
+TX-002,PC-101,2026-10-08,14:20,CloudHost Depot,Software,125.00,yes,Monthly staging server
+TX-003,PC-101,2026-10-08,14:20,CloudHost Depot,Software,125.00,yes,Monthly staging server
+TX-004,PC-101,2026-10-16,11:05,Metro Freight Co,Shipping,250.00,yes,Pallet shipment A
+TX-005,PC-101,2026-10-16,15:30,Metro Freight Co,Shipping,250.00,yes,Pallet shipment B
+TX-006,PC-102,2026-10-06,10:00,Northstar Print Shop,Printing,420.00,yes,Trade show brochures
+TX-007,PC-102,2026-10-13,13:45,Bluebird Digital Ads,Advertising,380.00,yes,October search campaign
+TX-008,PC-102,2026-10-22,16:10,Northstar Print Shop,Printing,295.00,yes,Booth banner reprint
+TX-009,PC-103,2026-10-07,08:40,Valley Hardware,Field Supplies,168.50,yes,Replacement fasteners
+TX-010,PC-103,2026-10-14,09:15,Apex Signage Co,Field Supplies,310.00,yes,Site signs order part 1
+TX-011,PC-103,2026-10-14,10:40,Apex Signage Co,Field Supplies,285.00,yes,Site signs order part 2
+TX-012,PC-103,2026-10-21,12:00,Valley Hardware,Field Supplies,320.00,yes,Safety cones
+TX-013,PC-103,2026-10-21,14:15,Pinecrest Tool Rental,Equipment Rental,260.00,yes,Generator day rental
+TX-014,PC-104,2026-10-17,11:20,Cedar Street Diner,Meals,92.40,yes,
+TX-015,PC-104,2026-10-18,16:05,Circuit City Parts,IT Hardware,114.00,yes,Emergency server room power cable
+TX-016,PC-104,2026-10-20,09:50,FastTrack Courier,Shipping,184.50,no,Overnight parts delivery
+TX-017,PC-104,2026-11-03,10:30,Office Basics Supply,Office Supplies,64.20,no,Whiteboard markers
+TX-018,PC-105,2026-10-09,15:00,Corner Mart,Gift Cards,150.00,yes,Client thank-you cards
+TX-019,PC-105,2026-10-12,13:15,Bayside Coffee Roasters,Meals,78.00,yes,
+TX-020,PC-106,2026-10-15,10:10,Rapid Mail Center,Postage,48.00,yes,Final return shipment
+TX-021,PC-106,2026-10-19,09:05,Summit Supply House,Office Supplies,219.00,yes,Printer toner cartridges
