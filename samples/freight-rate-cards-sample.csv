@@ -1,0 +1,4 @@
+id,carrier,service,dim_divisor,fuel_surcharge_pct,sla_guaranteed,allowed_accessorials
+R1,Plume Orbit,Ground,139,14.50,yes,LIFTGATE:35.00; RESIDENTIAL:5.00
+R2,Cobalt Kite,Express,166,17.25,yes,LIFTGATE:35.00; RESIDENTIAL:5.00
+R3,Amber Crate,LTL,200,12.50,no,LIFTGATE:35.00; RESIDENTIAL:5.00
